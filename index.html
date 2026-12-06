@@ -1,0 +1,153 @@
+Indha paaru Tharshini, idhu dhaan full *Code*! 👇
+
+Idha full ah copy pannu, *index.html* nu save pannu, GitHub la upload pannidu!
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StepStyle 👟 | Walk In Style</title>
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:#fff8ec;color:#222}
+header{background:linear-gradient(90deg,#111,#ff6b00);color:#fff;padding:25px 15px;text-align:center;position:sticky;top:0;z-index:10}
+header h1{margin:0;font-size:32px}
+header h1 span{color:#ffcc00}
+nav{margin-top:15px}
+nav a{color:#fff;text-decoration:none;margin:0 6px;font-weight:bold;font-size:13px;background:rgba(255,255,255,.15);padding:7px 12px;border-radius:20px}
+nav a:hover{background:#ffcc00;color:#111}
+.hero{background:#111;color:#fff;text-align:center;padding:50px 20px}
+.hero h2{font-size:32px;color:#ffcc00;margin:0}
+.hero p{color:#ddd}
+.hero button{background:#ffcc00;border:none;padding:12px 25px;font-weight:bold;border-radius:25px;cursor:pointer;font-size:16px;margin-top:10px}
+.container{max-width:1000px;margin:auto;padding:20px 15px}
+.box{background:#fff;border-radius:16px;padding:20px;margin-bottom:20px;box-shadow:0 4px 15px rgba(0,0,0,.08);border-left:6px solid #ff6b00}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:15px}
+.card{background:#fff;border-radius:12px;overflow:hidden;text-align:center;box-shadow:0 3px 10px rgba(0,0,0,.1);padding-bottom:12px}
+.card img{width:100%;height:140px;object-fit:cover}
+.card h3{margin:10px 0 5px}
+.card p{margin:0;color:#e60000;font-weight:bold}
+.card button{background:#111;color:#fff;border:none;padding:8px 12px;margin:8px 3px 0;border-radius:20px;cursor:pointer}
+.card button.buy{background:#ffcc00;color:#111}
+pre{background:#111;color:#7CFC00;padding:15px;border-radius:12px;overflow:auto;font-size:12px;white-space:pre-wrap}
+.output{background:#e8ffe8;border:2px dashed #00aa00;padding:15px;border-radius:12px;text-align:center;font-weight:bold}
+table{width:100%;border-collapse:collapse}
+td,th{border:1px solid #ddd;padding:10px;text-align:left;font-size:14px}
+th{background:#111;color:#fff}
+footer{background:#111;color:#fff;text-align:center;padding:15px;font-size:13px}
+#cartMsg{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:12px 20px;border-radius:25px;display:none}
+</style>
+</head>
+<body>
+
+<header>
+<h1>👟 Step<span>Style</span> 🩴</h1>
+<p>Walk In Style | Stylish & Comfortable Footwear</p>
+<nav>
+<a href="#aim">Aim</a>
+<a href="#procedure">Procedure</a>
+<a href="#shop">Shop</a>
+<a href="#script">Script</a>
+<a href="#output">Output & Result</a>
+</nav>
+</header>
+
+<div class="hero">
+<h2>Welcome to StepStyle</h2>
+<p>Find stylish and comfortable shoes & slippers for everyone.</p>
+<button onclick="document.getElementById('shop').scrollIntoView()">🛍️ Shop Now</button>
+</div>
+
+<div class="container">
+<div class="box" id="aim">
+<h2>🎯 AIM</h2>
+<p>To create a simple, attractive and user-friendly <b>Online Shopping Website</b> for Shoes & Slippers using <b>HTML, CSS and JavaScript</b>, where users can view products, add to cart and buy products easily.</p>
+</div>
+
+<div class="box" id="procedure">
+<h2>📝 PROCEDURE</h2>
+<table>
+<tr><th>Step</th><th>Procedure</th></tr>
+<tr><td>1</td><td>Created a new file <b>index.html</b></td></tr>
+<tr><td>2</td><td>Designed Header & Navigation</td></tr>
+<tr><td>3</td><td>Added Hero Section with Title & Shop Now Button</td></tr>
+<tr><td>4</td><td>Created Product Cards for Shoes & Slippers</td></tr>
+<tr><td>5</td><td>Styled website using CSS</td></tr>
+<tr><td>6</td><td>Added JavaScript for Add to Cart & Buy Now</td></tr>
+<tr><td>7</td><td>Added About, Contact, Footer</td></tr>
+<tr><td>8</td><td>Uploaded to GitHub & Enabled GitHub Pages</td></tr>
+</table>
+</div>
+
+<div class="box" id="shop">
+<h2>🛍️ LIVE SHOPPING</h2>
+<h3>👟 Shoes</h3>
+<div class="products">
+<div class="card"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"><h3>Sports Shoes</h3><p>₹1,499</p><button onclick="addToCart('Sports Shoes')">Add to Cart</button><button class="buy" onclick="buyNow('Sports Shoes')">Buy Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400"><h3>Casual Shoes</h3><p>₹1,299</p><button onclick="addToCart('Casual Shoes')">Add to Cart</button><button class="buy" onclick="buyNow('Casual Shoes')">Buy Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1560343090-f0409e92791a?w=400"><h3>Formal Shoes</h3><p>₹1,999</p><button onclick="addToCart('Formal Shoes')">Add to Cart</button><button class="buy" onclick="buyNow('Formal Shoes')">Buy Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400"><h3>Running Shoes</h3><p>₹1,799</p><button onclick="addToCart('Running Shoes')">Add to Cart</button><button class="buy" onclick="buyNow('Running Shoes')">Buy Now</button></div>
+</div>
+<br><h3>🩴 Slippers</h3>
+<div class="products">
+<div class="card"><img src="https://images.unsplash.com/photo-1603487742131-4160ec999306?w=400"><h3>Comfort Slippers</h3><p>₹499</p><button onclick="addToCart('Comfort Slippers')">Add to Cart</button><button class="buy" onclick="buyNow('Comfort Slippers')">Buy Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1603145733531-0c5a5d1f0a6d?w=400"><h3>Casual Slippers</h3><p>₹399</p><button onclick="addToCart('Casual Slippers')">Add to Cart</button><button class="buy" onclick="buyNow('Casual Slippers')">Buy Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1620138546344-7b2c38516edf?w=400"><h3>Flip Flops</h3><p>₹299</p><button onclick="addToCart('Flip Flops')">Add to Cart</button><button class="buy" onclick="buyNow('Flip Flops')">Buy Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=400"><h3>Home Slippers</h3><p>₹599</p><button onclick="addToCart('Home Slippers')">Add to Cart</button><button class="buy" onclick="buyNow('Home Slippers')">Buy Now</button></div>
+</div>
+</div>
+
+<div class="box" id="script">
+<h2>💻 SCRIPT</h2>
+<pre>
+&lt;header&gt; StepStyle - Navigation &lt;/header&gt;
+&lt;div class="card"&gt;
+  &lt;img src="shoe.jpg"&gt;
+  &lt;h3&gt;Sports Shoes&lt;/h3&gt;
+  &lt;p&gt;₹1,499&lt;/p&gt;
+&lt;/div&gt;
+
+function addToCart(name){
+  alert(name + " added to Cart");
+}
+function buyNow(name){
+  alert("Thank you! You purchased " + name);
+}
+</pre>
+</div>
+
+<div class="box" id="output">
+<h2>🖥️ OUTPUT & RESULT</h2>
+<div class="output">
+✅ Homepage Appears<br>
+✅ Products with Price are Displayed<br>
+✅ Add to Cart → Added to Cart Message<br>
+✅ Buy Now → Order Placed Message
+</div>
+<br>
+<p>Thus, a <b>fully working StepStyle Website</b> was successfully created using HTML, CSS and JavaScript and hosted on GitHub Pages.</p>
+</div>
+
+<div class="box" style="text-align:center">
+<h2>📞 Contact Us</h2>
+<p>📧 stepstyle@gmail.com | 📞 +91 98765 43210 | 📍 Chennai, Tamil Nadu</p>
+</div>
+</div>
+
+<footer>© 2026 StepStyle - Walk In Style | Mini Project by Tharshini</footer>
+<div id="cartMsg"></div>
+<script>
+let c=0;
+function showMsg(m){let x=document.getElementById('cartMsg');x.innerText=m;x.style.display='block';setTimeout(()=>{x.style.display='none'},2500);}
+function addToCart(n){c++;showMsg(n+" added to Cart 🛒 | Total: "+c);}
+function buyNow(n){showMsg("Thank you! You purchased "+n+" ✅ Order Placed!");}
+</script>
+</body>
+</html>
+*Epdi save pannanum?*
+1. Idha full ah *copy* pannu
+2. Phone la *Notepad / QuickEdit* app la paste pannu
+3. File name ah *index.html* nu save pannu
+4. GitHub la upload pannu
+
+Save pannitiya? Screenshot anuppu, naan paakuren!
